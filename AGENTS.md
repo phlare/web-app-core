@@ -5,6 +5,7 @@ This is a React SPA template built with Vite, React 19, TypeScript, and Tailwind
 - Reusable SPA template for product frontends with auth, API client, routing, shell, and shared UI primitives
 - This template must remain usable as a standalone repo. Do not rely on sibling repos, workspace-level skills, or cross-repo local documentation for required setup or usage guidance
 - Node 24 is pinned in `.nvmrc`; run `nvm use` from the repo root if the shell is on the wrong version
+- Branches, pull requests and commit messages: `CONTRIBUTING.md`. `main` is the only long-lived branch
 - Commit workflow: `.claude/instructions/commit_workflow.md`
 - Dependabot PR merging: `.claude/instructions/dependabot_workflow.md`
 - CI/CD setup: `.claude/instructions/ci_cd.md`
@@ -39,7 +40,7 @@ This is a React SPA template built with Vite, React 19, TypeScript, and Tailwind
 
 - Use `npm run precommit` when you are done with all changes and fix any pending issues
 - Prettier handles formatting (run `npm run format`)
-- ESLint 9 flat config with `typescript-eslint`, `react-hooks`, and `react-refresh` (run `npm run lint`)
+- ESLint flat config with `typescript-eslint`, `react-hooks`, and `react-refresh` (run `npm run lint`)
 - CI checks `format:check` and `lint`
 
 ## Commands
